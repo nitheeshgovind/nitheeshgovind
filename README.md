@@ -1,16 +1,24 @@
-## Hi there 👋
+# Nitheesh Govind
 
-<!--
-**nitheeshgovind/nitheeshgovind** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Modern personal brand website built with Next.js 15, TypeScript, and Tailwind CSS.
 
-Here are some ideas to get you started:
+## Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Next.js 15 App Router
+- TypeScript
+- Tailwind CSS
+
+## Local development
+
+```bash
+npm install
+npm run dev
+```
+
+## Site sections
+
+- Hero
+- About
+- Projects
+- Writing
+- Contact
